@@ -1,0 +1,49 @@
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.exe.config
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.exe
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.pdb
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.AssemblyReference.cache
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.MainForm.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Properties.Resources.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.GenerateResource.cache
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.exe
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.pdb
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Brand.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.BrandModule.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Product.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.ProductModule.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\MetroFramework.Design.dll
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\MetroFramework.dll
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Supplier.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.SupplierModule.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.UserAccount.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.CopyComplete
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Cashier.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.StockIn.resources
+C:\Users\MSI\Desktop\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.ProductStockIn.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Brand.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.BrandModule.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Cashier.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Category.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.CategoryModule.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.MainForm.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Product.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.ProductModule.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.ProductStockIn.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Properties.Resources.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.StockIn.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.Supplier.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.SupplierModule.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop_Management_Syatem.UserAccount.resources
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.GenerateResource.cache
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.CoreCompileInputs.cache
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.AssemblyReference.cache
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.exe.config
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.exe
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\SuperShop Management Syatem.pdb
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\MetroFramework.dll
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\bin\Debug\MetroFramework.Fonts.dll
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.csproj.CopyComplete
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.exe
+E:\OneDrive - American International University-Bangladesh\AIUB\7th Semester\Finalterm\OBJECT ORIENTED PROGRAMMING 2\Project\SuperShop Management Syatem\SuperShop Management Syatem\obj\Debug\SuperShop Management Syatem.pdb
